@@ -1,9 +1,6 @@
-import sklearn, numpy
-print("sklearn:", sklearn.__version__, "numpy:", numpy.__version__)
-
 streamlit
 scikit-learn==1.6.1
-numpy==2.0.2
+numpy
 pandas
 joblib
 openpyxl
